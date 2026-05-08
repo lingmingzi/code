@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+log/
+logs/
+
+# Checkpoints / models
+*.ckpt
+*.pth
+*.pt
+*.pkl
+checkpoints/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Config local overrides
+*.local.toml
+*.local.ini
+
+# Git
+.gitignore
